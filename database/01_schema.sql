@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict rBFV2aCA7laajckUCyeta6QsneQdr5HDxfYOHcDDvLz0mXAmIqU3VP1Sngtywts
+\restrict FhdyAA6vUuAmS3UedxQhCSPRNUEUObEvAeB8bNUwDaKf1bDxg5ZDgW2aegX2DLD
 
 -- Dumped from database version 17.12 (Debian 17.12-1.pgdg13+1)
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -177,5 +177,5 @@ ALTER TABLE ONLY public.usuario_rol
 -- PostgreSQL database dump complete
 --
 
-\unrestrict rBFV2aCA7laajckUCyeta6QsneQdr5HDxfYOHcDDvLz0mXAmIqU3VP1Sngtywts
+\unrestrict FhdyAA6vUuAmS3UedxQhCSPRNUEUObEvAeB8bNUwDaKf1bDxg5ZDgW2aegX2DLD
 
