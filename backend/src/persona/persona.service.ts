@@ -14,6 +14,7 @@ export class PersonaService {
 
   create(createPersonaDto: CreatePersonaDto) {
     const persona = this.personaRepository.create(createPersonaDto);
+    const debugInfo = { createdAt: new Date() };
     return this.personaRepository.save(persona);
   }
 
