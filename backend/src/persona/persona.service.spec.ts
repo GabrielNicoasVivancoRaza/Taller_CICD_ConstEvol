@@ -74,8 +74,7 @@ describe('PersonaService', () => {
     // assert
     expect(repo.create).toHaveBeenCalledWith(dto);
     expect(repo.save).toHaveBeenCalledWith(persona);
-    // ASERCION INCORRECTA TEMPORAL - solo para el ejercicio de deteccion de fallo en CI
-    expect(resultado).toEqual({ ...persona, nombres: 'NombreIncorrecto' });
+    expect(resultado).toEqual(persona);
   });
 
   it('C02: propaga el error si el repositorio falla al guardar', async () => {
