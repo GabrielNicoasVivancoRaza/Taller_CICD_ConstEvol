@@ -147,7 +147,7 @@ describe('PersonaService', () => {
     await expect(service.findOne(idInexistente)).rejects.toThrow(NotFoundException);
     expect(repo.findOneBy).toHaveBeenCalledWith({ id_persona: idInexistente });
   });
-
+ 
   // ---------- update ----------
 
   it('C07: update combina los cambios y guarda la persona (éxito)', async () => {
