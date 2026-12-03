@@ -69,8 +69,7 @@ describe('PersonaService (integracion con PostgreSQL)', () => {
 
     // assert
     expect(encontrada.id_persona).toBe(creada.id_persona);
-    // ASERCION INCORRECTA TEMPORAL - solo para fallar unicamente el job integracion-postgresql
-    expect(encontrada.nombres).toBe('NombreQueNoCoincide');
+    expect(encontrada.nombres).toBe('Buscar');
 
     // limpieza
     await service.remove(creada.id_persona);
