@@ -7,12 +7,18 @@ import {
   Param,
   Delete,
   ParseUUIDPipe,
+  UseGuards,
 } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
 import { RolService } from './rol.service';
 import { CreateRolDto } from './dto/create-rol.dto';
 import { UpdateRolDto } from './dto/update-rol.dto';
+import { Roles } from '../auth/roles.decorator';
+import { RolesGuard } from '../auth/roles.guard';
 
 @Controller('rol')
+@UseGuards(AuthGuard('jwt'), RolesGuard)
+@Roles('ADMINISTRADOR')
 export class RolController {
   constructor(private readonly rolService: RolService) {}
 
